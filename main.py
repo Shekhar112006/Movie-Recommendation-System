@@ -8,7 +8,7 @@ from sklearn.metrics.pairwise import cosine_similarity
 # -------------------------------
 # 1. Load Dataset
 # -------------------------------
-df = pd.read_csv("movies.csv")
+df = pd.read_csv("movie_dataset.csv")
 
 # check data
 print("Dataset Loaded Successfully!\n")
@@ -71,8 +71,6 @@ def recommend(movie_name, top_n=5):
         count += 1
         if count == top_n:
             break
-
-
 # -------------------------------
 # 7. User Input
 # -------------------------------
