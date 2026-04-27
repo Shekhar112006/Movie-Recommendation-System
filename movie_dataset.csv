@@ -1,0 +1,101 @@
+movie_id,title,genre,keywords,cast,director
+1,Inception,Action Sci-Fi,dream heist mind,Leonardo DiCaprio,Nolan
+2,Interstellar,Adventure Sci-Fi,space time blackhole,Matthew McConaughey,Nolan
+3,The Dark Knight,Action Crime,joker gotham hero,Christian Bale,Nolan
+4,Avengers Endgame,Action Superhero,marvel battle time,Robert Downey Jr,Russo
+5,Iron Man,Action Superhero,tech suit genius,Robert Downey Jr,Favreau
+6,Doctor Strange,Fantasy Superhero,magic multiverse,Benedict Cumberbatch,Derrickson
+7,Shutter Island,Thriller Mystery,mental twist island,Leonardo DiCaprio,Scorsese
+8,Titanic,Romance Drama,ship love tragedy,Leonardo DiCaprio,Cameron
+9,Avatar,Sci-Fi Adventure,alien planet war,Sam Worthington,Cameron
+10,The Matrix,Sci-Fi Action,virtual reality ai,Keanu Reeves,Wachowski
+11,Gladiator,Action Drama,roman revenge arena,Russell Crowe,Scott
+12,Joker,Crime Drama,mental society chaos,Joaquin Phoenix,Phillips
+13,Parasite,Thriller Drama,class poor rich,Bong Joon Ho,Bong
+14,Avengers Infinity War,Action Superhero,marvel thanos war,Robert Downey Jr,Russo
+15,Thor Ragnarok,Action Superhero,thor hulk battle,Chris Hemsworth,Waititi
+16,Black Panther,Action Superhero,wakanda king hero,Chadwick Boseman,Coogler
+17,Spider-Man Homecoming,Action Superhero,teen hero school,Tom Holland,Watts
+18,Doctor Sleep,Horror Thriller,dream psychic horror,Ewan McGregor,Flanagan
+19,The Conjuring,Horror Supernatural,ghost haunting house,Patrick Wilson,Wan
+20,Annabelle,Horror Supernatural,doll evil spirit,Annabelle Wallis,Wan
+21,The Nun,Horror Supernatural,church demon nun,Taissa Farmiga,Hardy
+22,It,Horror Thriller,clown fear kids,Bill Skarsgard,Muschietti
+23,Deadpool,Action Comedy,antihero funny fight,Ryan Reynolds,Miller
+24,Logan,Action Drama,mutant last journey,Hugh Jackman,Mangold
+25,X-Men,Action Sci-Fi,mutants powers team,Hugh Jackman,Singer
+26,Transformers,Action Sci-Fi,robots war earth,Shia LaBeouf,Bay
+27,Fast Five,Action Crime,car heist racing,Vin Diesel,Lin
+28,Furious 7,Action Crime,car revenge racing,Vin Diesel,Wan
+29,John Wick,Action Thriller,assassin revenge dog,Keanu Reeves,Stahelski
+30,Extraction,Action Thriller,mission rescue war,Chris Hemsworth,Hargrave
+31,The Revenant,Adventure Drama,survival revenge cold,Leonardo DiCaprio,Iñárritu
+32,Life of Pi,Adventure Drama,ship tiger survival,Suraj Sharma,Lee
+33,Gravity,Sci-Fi Thriller,space survival alone,Sandra Bullock,Cuarón
+34,The Martian,Sci-Fi Adventure,mars survival science,Matt Damon,Scott
+35,Blade Runner,Sci-Fi Thriller,android future noir,Harrison Ford,Scott
+36,Arrival,Sci-Fi Drama,alien language time,Amy Adams,Villeneuve
+37,Dune,Sci-Fi Adventure,desert spice war,Timothée Chalamet,Villeneuve
+38,Tenet,Sci-Fi Action,time inversion spy,John David Washington,Nolan
+39,The Prestige,Drama Mystery,magic rivalry illusion,Hugh Jackman,Nolan
+40,Memento,Thriller Mystery,memory loss revenge,Guy Pearce,Nolan
+41,The Social Network,Drama Biography,facebook startup story,Jesse Eisenberg,Fincher
+42,Fight Club,Drama Thriller,underground fight mind,Brad Pitt,Fincher
+43,Seven,Crime Thriller,serial killer sins,Brad Pitt,Fincher
+44,Zodiac,Crime Thriller,serial killer investigation,Robert Downey Jr,Fincher
+45,Gone Girl,Thriller Mystery,marriage crime mystery,Ben Affleck,Fincher
+46,The Wolf of Wall Street,Drama Biography,stock fraud money,Leonardo DiCaprio,Scorsese
+47,Goodfellas,Crime Drama,mafia life crime,Ray Liotta,Scorsese
+48,Casino,Crime Drama,vegas mafia power,Robert De Niro,Scorsese
+49,The Irishman,Crime Drama,aging mafia hitman,Robert De Niro,Scorsese
+50,The Departed,Crime Thriller,undercover mafia cop,Leonardo DiCaprio,Scorsese
+51,Forrest Gump,Drama Romance,life journey love,Tom Hanks,Zemeckis
+52,Cast Away,Adventure Drama,island survival alone,Tom Hanks,Zemeckis
+53,Saving Private Ryan,War Drama,ww2 rescue mission,Tom Hanks,Spielberg
+54,Schindlers List,History Drama,holocaust rescue,Oskar Schindler,Spielberg
+55,Jurassic Park,Adventure Sci-Fi,dinosaur island chaos,Sam Neill,Spielberg
+56,The Lion King,Animation Drama,king lion journey,Simba,Allers
+57,Frozen,Animation Fantasy,ice queen magic,Elsa,Buck
+58,Toy Story,Animation Comedy,toys life adventure,Tom Hanks,Lasseter
+59,Cars,Animation Comedy,racing car story,Lightning McQueen,Lasseter
+60,Up,Animation Drama,old man adventure,Carl Fredricksen,Docter
+61,Coco,Animation Fantasy,music family spirit,Miguel,Unkrich
+62,Moana,Animation Adventure,ocean journey hero,Moana,Clements
+63,Aladdin,Fantasy Adventure,genie magic wish,Will Smith,Ritchie
+64,Hercules,Animation Fantasy,greek hero god,Hercules,Clements
+65,Harry Potter 1,Fantasy Adventure,wizard school magic,Daniel Radcliffe,Columbus
+66,Harry Potter 2,Fantasy Adventure,wizard mystery chamber,Daniel Radcliffe,Columbus
+67,Harry Potter 3,Fantasy Adventure,time magic prisoner,Daniel Radcliffe,Cuarón
+68,Harry Potter 4,Fantasy Adventure,tournament wizard danger,Daniel Radcliffe,Newell
+69,Harry Potter 5,Fantasy Adventure,order phoenix war,Daniel Radcliffe,Yates
+70,Harry Potter 6,Fantasy Adventure,dark prince secret,Daniel Radcliffe,Yates
+71,Harry Potter 7,Fantasy Adventure,final battle horcrux,Daniel Radcliffe,Yates
+72,The Hobbit 1,Fantasy Adventure,dwarf journey dragon,Martin Freeman,Jackson
+73,The Hobbit 2,Fantasy Adventure,dragon battle quest,Martin Freeman,Jackson
+74,The Hobbit 3,Fantasy Adventure,five armies war,Martin Freeman,Jackson
+75,LOTR Fellowship,Fantasy Adventure,ring journey quest,Elijah Wood,Jackson
+76,LOTR Two Towers,Fantasy Adventure,war middle earth,Elijah Wood,Jackson
+77,LOTR Return King,Fantasy Adventure,final ring battle,Elijah Wood,Jackson
+78,The Batman,Action Crime,gotham detective dark,Robert Pattinson,Reeves
+79,Superman,Action Superhero,alien hero earth,Henry Cavill,Snyder
+80,Wonder Woman,Action Superhero,amazon warrior god,Gal Gadot,Jenkins
+81,Aquaman,Action Superhero,sea king war,Jason Momoa,Wan
+82,Shazam,Action Superhero,magic kid hero,Zachary Levi,Sandberg
+83,Black Adam,Action Superhero,antihero power god,Dwayne Johnson,Collet
+84,Venom,Action Superhero,symbiote alien antihero,Tom Hardy,Fleischer
+85,Morbius,Action Superhero,vampire science hero,Jared Leto,Espinosa
+86,The Flash,Action Superhero,time speed hero,Ezra Miller,Muschietti
+87,Doctor Who Movie,Sci-Fi Adventure,time travel doctor,David Tennant,Various
+88,Edge of Tomorrow,Sci-Fi Action,time loop war,Tom Cruise,Liman
+89,Oblivion,Sci-Fi Thriller,earth future memory,Tom Cruise,Kosinski
+90,Top Gun,Action Drama,pilot air force,Tom Cruise,Scott
+91,Top Gun Maverick,Action Drama,pilot legacy mission,Tom Cruise,Kosinski
+92,Mission Impossible,Action Thriller,spy mission agent,Tom Cruise,De Palma
+93,Mission Impossible Fallout,Action Thriller,spy nuclear mission,Tom Cruise,McQuarrie
+94,The Hangover,Comedy Drama,party vegas chaos,Bradley Cooper,Phillips
+95,Superbad,Comedy Drama,teen party school,Jonah Hill,Mottola
+96,Step Brothers,Comedy,funny family chaos,Will Ferrell,Mckay
+97,The Mask,Comedy Fantasy,mask power funny,Jim Carrey,Russell
+98,Bruce Almighty,Comedy Fantasy,god power funny,Jim Carrey,Shadyac
+99,Dumb and Dumber,Comedy,stupid funny journey,Jim Carrey,Farrelly
+100,Ace Ventura,Comedy,pet detective funny,Jim Carrey,Oedekerk
